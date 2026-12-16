@@ -3,14 +3,14 @@ description: An example of how to host research data using existing services.
 topnav_title: CMB-S4 Data Portal
 site_title: CMB-S4 Data Portal
 company_name: CMB-S4 Collaboration
-github_editme_path: CMB-S4/serverless-data-portal-cmb-s4/blob/main/
+github_editme_path: hpc4cmb/cmbdata.org/blob/main/
 
 show_downloads: false
 header_pages:
   - /#datasets
 
 highlighter: rouge
-feedback_link: https://github.com/CMB-S4/serverless-data-portal-cmb-s4/issues/new
+feedback_link: https://github.com/hpc4cmb/cmbdata.org/issues/new
 
 markdown: kramdown
 kramdown:
@@ -67,9 +67,12 @@ sidebars:
 description: "CMB-S4 Data Portal"
 # the description is used in the feed.xml file
 
-# needed for sitemap.xml file only
-# url: http://idratherbewriting.com
-# baseurl: /documentation-theme-jekyll
+url: "https://cmbdata.org"
+baseurl: ""
+
+# jekyll-feed generates /feed.xml, which _includes/head.html advertises
+plugins:
+  - jekyll-feed
 
 
 github: [metadata]

@@ -24,7 +24,7 @@ For technical details about the portal, see the [About page](about.md).
 Browsing the metadata on the website is always public for any dataset.
 Data access can be restricted dataset by dataset to CMB-S4 Collaboration members or to members of the CMB-S4 Data Management group.
 
-If you are a member of the CMB-S4 Collaboration, you should have received an invite on your registered email address to join the [CMB-S4 Collaboration Globus group](https://app.globus.org/groups/49966b08-15a6-11ec-ac5b-5fee5047b788/) if you get permission denied, please [open an issue in the repository](https://github.com/CMB-S4/serverless-data-portal-cmb-s4/issues/new).
+If you are a member of the CMB-S4 Collaboration, you should have received an invite on your registered email address to join the [CMB-S4 Collaboration Globus group](https://app.globus.org/groups/49966b08-15a6-11ec-ac5b-5fee5047b788/) if you get permission denied, please [open an issue in the repository](https://github.com/hpc4cmb/cmbdata.org/issues/new).
 
 ## How to download data
 
