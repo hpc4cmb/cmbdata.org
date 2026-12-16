@@ -1,6 +1,6 @@
 ---
 title: "PanEx V1 Skies for Litebird"
-author: "CMB-S4 x LiteBIRD working group"
+author: "CMBdata x LiteBIRD working group"
 description: "PanEx V1 Skies for Litebird"
 date_created: "2023-08-10"
 ---

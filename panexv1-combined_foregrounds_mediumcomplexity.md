@@ -1,6 +1,6 @@
 ---
 title: "PanEx V1 Skies combined_foregrounds_mediumcomplexity"
-author: "CMB-S4 Collaboration"
+author: "CMBdata Collaboration"
 description: "PanEx V1 Skies combined_foregrounds_mediumcomplexity"
 date_created: "2023-09-12"
 seo:

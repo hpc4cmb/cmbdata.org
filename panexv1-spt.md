@@ -11,7 +11,7 @@ date_created: "2024-09-11"
 
 ## Description
 
-See the [documentation in the `CMB-S4/s4mapbasedsims` repository](https://github.com/CMB-S4/s4mapbasedsims/tree/main/202308_panexp_spt3g#readme)
+See the [documentation in the `s4mapbasedsims` repository](https://github.com/CMB-S4/s4mapbasedsims/tree/main/202308_panexp_spt3g#readme)
 
 ## Data Access
 

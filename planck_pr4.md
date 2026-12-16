@@ -1,6 +1,6 @@
 ---
 title: "Planck PR4"
-author: "CMB-S4 Collaboration"
+author: "CMBdata Collaboration"
 description: "Planck Public Release 4"
 date_created: "2023-03-22"
 ---

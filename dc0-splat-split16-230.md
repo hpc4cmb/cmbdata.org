@@ -1,7 +1,7 @@
 ---
-title: "CMB-S4 DC0 SPLAT Split16 230GHz"
-author: "CMB-S4 Collaboration"
-description: "CMB-S4 DC0 SPLAT Split16 230GHz"
+title: "CMBdata DC0 SPLAT Split16 230GHz"
+author: "CMBdata Collaboration"
+description: "CMBdata DC0 SPLAT Split16 230GHz"
 date_created: "2023-12-07"
 seo:
   type: Dataset
@@ -9,7 +9,7 @@ seo:
 
 [Back to release](./dc0.html#datasets)
 
-# Dataset: CMB-S4 DC0 SPLAT Split16 230GHz
+# Dataset: CMBdata DC0 SPLAT Split16 230GHz
 
 - Telescope: South Pole Large Aperture Telescope (SPLAT)
 - Split: `16`

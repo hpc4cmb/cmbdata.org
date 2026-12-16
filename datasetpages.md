@@ -6,7 +6,7 @@ As a minimum, datasets are contained within a folder with one or more files and 
 have subfolders. Along with the files making up the dataset, dataset folders contain a JSON file (`manifest.json`) using the BDBag [remote file manifest
 format](https://github.com/fair-research/bdbag/blob/master/doc/config.md#remote-file-manifest). 
 
-The files making up the datasets and their manifests are stored in a Globus Guest Collection (CMB S4 Data Portal POC, UUID `38f01147-f09e-483d-a552-3866669a846d`). The datasets are currently grouped under a `/datareleases/` folder, with a single `npipe6v20` data release.
+The files making up the datasets and their manifests are stored in a Globus Guest Collection (CMBdata Portal POC, UUID `38f01147-f09e-483d-a552-3866669a846d`). The datasets are currently grouped under a `/datareleases/` folder, with a single `npipe6v20` data release.
 
 The manifest is a simple list of:
 
@@ -39,7 +39,7 @@ $ shasum -a 512 file1.dat
 
 ### URLs
 
-For the CMB-S4 Data Repository POC, the datasets are being stored in a Globus Guest Collection with a base URL of
+For the CMBdata Repository POC, the datasets are being stored in a Globus Guest Collection with a base URL of
 
 ```
 https://g-456d30.0ed28.75bc.data.globus.org/
@@ -146,7 +146,7 @@ seo:
 ```
 ---
 title: "TOAST NPIPE 6v20 Dataset A"
-author: "CMB-S4 Collaboration"
+author: "CMBdata Collaboration"
 description: "Example dataset"
 date_created: "2023-01-24"
 seo:
@@ -163,7 +163,7 @@ Example dataset
 
 ## Data Access
 
-Access to this dataset requires approval. Requst to join the Globus Group [CMB-S4 Collaborators (POC)](https://app.globus.org/groups/e3a53329-9aaa-11ed-b37d-b7fded1d3618/about) for access.
+Access to this dataset requires approval. Requst to join the Globus Group [CMBdata Collaborators (POC)](https://app.globus.org/groups/e3a53329-9aaa-11ed-b37d-b7fded1d3618/about) for access.
 
 [Request Access](https://app.globus.org/groups/e3a53329-9aaa-11ed-b37d-b7fded1d3618/join)
 

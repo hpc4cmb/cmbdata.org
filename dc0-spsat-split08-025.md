@@ -1,7 +1,7 @@
 ---
-title: "CMB-S4 DC0 SPSAT Split08 025GHz"
-author: "CMB-S4 Collaboration"
-description: "CMB-S4 DC0 SPSAT Split08 025GHz"
+title: "CMBdata DC0 SPSAT Split08 025GHz"
+author: "CMBdata Collaboration"
+description: "CMBdata DC0 SPSAT Split08 025GHz"
 date_created: "2023-12-07"
 seo:
   type: Dataset
@@ -10,7 +10,7 @@ seo:
 
 [Back to release](./dc0.html#datasets)
 
-# Dataset: CMB-S4 DC0 SPSAT Split08 025GHz
+# Dataset: CMBdata DC0 SPSAT Split08 025GHz
 
 - Telescope: South Pole Small Aperture Telescope (SPSAT)
 - Split: `08`

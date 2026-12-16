@@ -1,7 +1,7 @@
 ---
-title: "CMB-S4 DC0 CHLAT Split02 150GHz"
-author: "CMB-S4 Collaboration"
-description: "CMB-S4 DC0 CHLAT Split02 150GHz"
+title: "CMBdata DC0 CHLAT Split02 150GHz"
+author: "CMBdata Collaboration"
+description: "CMBdata DC0 CHLAT Split02 150GHz"
 date_created: "2023-12-07"
 seo:
   type: Dataset
@@ -9,7 +9,7 @@ seo:
 
 [Back to release](./dc0.html#datasets)
 
-# Dataset: CMB-S4 DC0 CHLAT Split02 150GHz
+# Dataset: CMBdata DC0 CHLAT Split02 150GHz
 
 - Telescope: Chilean Large Aperture Telescope (CHLAT)
 - Split: `02`

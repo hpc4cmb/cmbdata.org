@@ -1,6 +1,6 @@
 ---
-title: "Technical details about the CMB-S4 data portal"
-author: "CMB-S4 Collaboration"
+title: "Technical details about the CMBdata portal"
+author: "CMBdata Collaboration"
 date_created: "2023-03-17"
 ---
 

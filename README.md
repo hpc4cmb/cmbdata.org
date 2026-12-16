@@ -1,4 +1,4 @@
-#  Serverless Data Portal prototype for CMB-S4
+#  Serverless Data Portal prototype for CMBdata
 
 [![pages-build-deployment](https://github.com/hpc4cmb/cmbdata.org/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/hpc4cmb/cmbdata.org/actions/workflows/pages/pages-build-deployment)
 
@@ -16,7 +16,7 @@ therefore any data under:
 
 The collections on Globus:
 
-* [Globus Connection named "CMB-S4 Data Portal at NERSC"](https://app.globus.org/file-manager/collections/c9dc477a-3db5-4946-874d-a5dc7efcabcf/)
+* [Globus Connection named "CMBdata Portal at NERSC"](https://app.globus.org/file-manager/collections/c9dc477a-3db5-4946-874d-a5dc7efcabcf/)
 * [CMB Collection](https://app.globus.org/file-manager/collections/53b2a147-ae9d-4bbf-9d18-3b46d133d4bb/overview)
 
 ## How to prepare a release

@@ -1,13 +1,13 @@
 ---
-title: "CMB-S4 Data Repository"
-author: "CMB-S4 Collaboration"
-description: "Proof-of-concept data repository for the CMB-S4 Collaboration"
+title: "CMBdata Repository"
+author: "CMBdata Collaboration"
+description: "Proof-of-concept data repository for the CMBdata Collaboration"
 date_created: "2023-01-22"
 ---
 
-# CMB-S4 Data Portal
+# CMBdata Portal
 
-The CMB-S4 Data Portal hosts the CMB-S4 data products and other datasets of interest for the Cosmic Microwave Background community.
+The CMBdata Portal hosts CMB data products and other datasets of interest for the Cosmic Microwave Background community.
 
 The data hosting/transfer capability and permissions are provided by [Globus](https://globus.org), the Portal website is a discovery, navigation and documentation tool.
 
@@ -15,16 +15,16 @@ For technical details about the portal, see the [About page](about.md).
 
 ## Data Releases
 
-- [Data Challenge 0 (DC0)](dc0.html) - Data download is currently restricted to CMB-S4 Collaboration members
+- [Data Challenge 0 (DC0)](dc0.html) - Data download is currently restricted to CMBdata Collaboration members
 - [Planck Public Release 4 (Planck PR4)](planck_pr4.html) - Public
 - [PanEx V1 Skies (PanEx V1)](panexv1.html) - Public
 
 ## Data Access 
 
 Browsing the metadata on the website is always public for any dataset.
-Data access can be restricted dataset by dataset to CMB-S4 Collaboration members or to members of the CMB-S4 Data Management group.
+Data access can be restricted dataset by dataset to CMBdata Collaboration members or to members of the CMBdata data management group.
 
-If you are a member of the CMB-S4 Collaboration, you should have received an invite on your registered email address to join the [CMB-S4 Collaboration Globus group](https://app.globus.org/groups/49966b08-15a6-11ec-ac5b-5fee5047b788/) if you get permission denied, please [open an issue in the repository](https://github.com/hpc4cmb/cmbdata.org/issues/new).
+If you are a member of the CMBdata Collaboration, you should have received an invite on your registered email address to join the [CMBdata Collaboration Globus group](https://app.globus.org/groups/49966b08-15a6-11ec-ac5b-5fee5047b788/) if you get permission denied, please [open an issue in the repository](https://github.com/hpc4cmb/cmbdata.org/issues/new).
 
 ## How to download data
 

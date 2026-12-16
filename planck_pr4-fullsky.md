@@ -1,6 +1,6 @@
 ---
 title: "Planck PR4 FULLSKY"
-author: "CMB-S4 Collaboration"
+author: "CMBdata Collaboration"
 description: "Planck Public Release 4 FULLSKY"
 date_created: "2023-03-22"
 seo:

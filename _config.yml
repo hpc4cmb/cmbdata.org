@@ -1,8 +1,8 @@
-title: CMB S4 Repository POC
-description: An example of how to host research data using existing services.
-topnav_title: CMB-S4 Data Portal
-site_title: CMB-S4 Data Portal
-company_name: CMB-S4 Collaboration
+title: CMBdata Repository
+description: Data portal for Cosmic Microwave Background datasets.
+topnav_title: CMBdata
+site_title: CMBdata Portal
+company_name: CMBdata Collaboration
 github_editme_path: hpc4cmb/cmbdata.org/blob/main/
 
 show_downloads: false
@@ -64,7 +64,7 @@ defaults:
 sidebars:
 - home_sidebar
 
-description: "CMB-S4 Data Portal"
+description: "CMBdata Portal"
 # the description is used in the feed.xml file
 
 url: "https://cmbdata.org"

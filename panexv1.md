@@ -1,13 +1,13 @@
 ---
 title: "PanEx V1 Skies"
-author: "CMB-S4 Collaboration"
+author: "CMBdata Collaboration"
 description: "PanEx V1 Skies"
 date_created: "2023-09-12"
 ---
 
 [Back to catalog](./#data-releases)
 
-# Data Release: CMB-S4 PanEx V1 Skies (PanExV1)
+# Data Release: PanEx V1 Skies (PanExV1)
 
 ## Description
 
