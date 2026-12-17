@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies Simons Observatory combined foregrounds highcomplexity"
-author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies SO combined_foregrounds_highcomplexity"
+title: "Dataset: PanEx V1 Skies LiteBIRD combined foregrounds highcomplexity"
+author: "CMB-S4 x LiteBIRD working group"
+description: "PanEx V1 Skies LiteBIRD combined_foregrounds_highcomplexity"
 date_created: "2023-03-21"
 seo:
   type: Dataset

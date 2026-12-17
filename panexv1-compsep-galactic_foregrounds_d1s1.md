@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies WMAP galactic foregrounds d1s1"
+title: "Dataset: PanEx V1 Skies compsep galactic foregrounds d1s1"
 author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies WMAP galactic_foregrounds_d1s1"
+description: "PanEx V1 Skies compsep galactic_foregrounds_d1s1"
 date_created: "2025-03-18"
 seo:
   type: Dataset

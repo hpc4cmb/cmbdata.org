@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies WMAP cmb c3"
+title: "Dataset: PanEx V1 Skies compsep cmb c3"
 author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies WMAP cmb_c3"
+description: "PanEx V1 Skies compsep cmb_c3"
 date_created: "2025-03-18"
 seo:
   type: Dataset

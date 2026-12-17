@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies WMAP synchrotron s1"
+title: "Dataset: PanEx V1 Skies compsep synchrotron s1"
 author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies WMAP synchrotron_s1"
+description: "PanEx V1 Skies compsep synchrotron_s1"
 date_created: "2025-03-18"
 seo:
   type: Dataset

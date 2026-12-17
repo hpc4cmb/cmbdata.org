@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies Simons Observatory synchrotron s7"
-author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies SO synchrotron_s7"
+title: "Dataset: PanEx V1 Skies LiteBIRD synchrotron s7"
+author: "CMB-S4 x LiteBIRD working group"
+description: "PanEx V1 Skies LiteBIRD synchrotron_s7"
 date_created: "2023-03-21"
 seo:
   type: Dataset

@@ -46,9 +46,9 @@ def write_dataset(dset, n_files, data_size, file_table_rows):
     dsettext = dset.replace("_", " ")
 
     dset_text = f"""---
-title: "Dataset: PanEx V1 Skies Simons Observatory {dsettext}"
-author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies SO {dset}"
+title: "Dataset: PanEx V1 Skies LiteBIRD {dsettext}"
+author: "CMB-S4 x LiteBIRD working group"
+description: "PanEx V1 Skies LiteBIRD {dset}"
 date_created: "2023-03-21"
 seo:
   type: Dataset

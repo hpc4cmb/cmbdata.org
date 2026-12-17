@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies WMAP dust d9"
+title: "Dataset: PanEx V1 Skies compsep dust d9"
 author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies WMAP dust_d9"
+description: "PanEx V1 Skies compsep dust_d9"
 date_created: "2025-03-18"
 seo:
   type: Dataset

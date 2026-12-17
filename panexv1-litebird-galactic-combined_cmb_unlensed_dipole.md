@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies Simons Observatory combined cmb unlensed dipole"
-author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies SO combined_cmb_unlensed_dipole"
+title: "Dataset: PanEx V1 Skies LiteBIRD combined cmb unlensed dipole"
+author: "CMB-S4 x LiteBIRD working group"
+description: "PanEx V1 Skies LiteBIRD combined_cmb_unlensed_dipole"
 date_created: "2023-03-21"
 seo:
   type: Dataset

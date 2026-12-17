@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies Simons Observatory ame a1"
-author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies SO ame_a1"
+title: "Dataset: PanEx V1 Skies LiteBIRD ame a1"
+author: "CMB-S4 x LiteBIRD working group"
+description: "PanEx V1 Skies LiteBIRD ame_a1"
 date_created: "2023-03-21"
 seo:
   type: Dataset

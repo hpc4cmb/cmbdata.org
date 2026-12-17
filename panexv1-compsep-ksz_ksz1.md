@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies WMAP ksz ksz1"
+title: "Dataset: PanEx V1 Skies compsep ksz ksz1"
 author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies WMAP ksz_ksz1"
+description: "PanEx V1 Skies compsep ksz_ksz1"
 date_created: "2025-03-18"
 seo:
   type: Dataset

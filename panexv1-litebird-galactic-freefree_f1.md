@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies Simons Observatory freefree f1"
-author: "Simons Observatory Collaboration"
-description: "PanEx V1 Skies SO freefree_f1"
+title: "Dataset: PanEx V1 Skies LiteBIRD freefree f1"
+author: "CMB-S4 x LiteBIRD working group"
+description: "PanEx V1 Skies LiteBIRD freefree_f1"
 date_created: "2023-03-21"
 seo:
   type: Dataset
