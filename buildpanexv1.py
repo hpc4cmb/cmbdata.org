@@ -37,7 +37,7 @@ def write_dataset(dset, n_files, data_size, file_table_rows):
 
     dset_text = f"""---
 title: "PanEx V1 Skies {dset}"
-author: "CMBdata Collaboration"
+author: "CMB-S4 Collaboration"
 description: "PanEx V1 Skies {dset}"
 date_created: "2023-09-12"
 seo:

@@ -1,6 +1,6 @@
 ---
 title: "Planck PR4 LOWRES"
-author: "CMBdata Collaboration"
+author: "CMB-S4 Collaboration"
 description: "Planck Public Release 4 LOWRES"
 date_created: "2023-03-22"
 seo:

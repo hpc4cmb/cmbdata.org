@@ -68,9 +68,9 @@ def write_dataset(mission, split, band, n_files, data_size, file_table_rows):
     )
 
     dset_text = f"""---
-title: "CMBdata DC0 {mission.upper()} Split{split} {band}GHz"
-author: "CMBdata Collaboration"
-description: "CMBdata DC0 {mission.upper()} Split{split} {band}GHz"
+title: "CMB-S4 DC0 {mission.upper()} Split{split} {band}GHz"
+author: "CMB-S4 Collaboration"
+description: "CMB-S4 DC0 {mission.upper()} Split{split} {band}GHz"
 date_created: "2023-12-07"
 seo:
   type: Dataset
@@ -78,7 +78,7 @@ seo:
 
 [Back to release](./dc0.html#datasets)
 
-# Dataset: CMBdata DC0 {mission.upper()} Split{split} {band}GHz
+# Dataset: CMB-S4 DC0 {mission.upper()} Split{split} {band}GHz
 
 - Telescope: {missions[mission]["fullname"]} ({mission.upper()})
 - Split: `{split}`
@@ -161,7 +161,7 @@ with open("dc0-dset-table.md", "w") as f:
     f.write(writer.dumps())
 
 with open("dc0-sidebar.yml", "w") as f:
-    f.write("  - title: CMBdata Data Challenge 0 (DC0)\n")
+    f.write("  - title: CMB-S4 Data Challenge 0 (DC0)\n")
     f.write("    output: web\n")
     f.write("    folderitems:\n")
     f.write("    - title: Data Challenge 0 Release Page\n")

@@ -1,6 +1,6 @@
 ---
 title: "PanEx V1 Skies"
-author: "CMBdata Collaboration"
+author: "CMB-S4 Collaboration"
 description: "PanEx V1 Skies"
 date_created: "2023-09-12"
 ---

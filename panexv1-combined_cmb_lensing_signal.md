@@ -1,6 +1,6 @@
 ---
 title: "PanEx V1 Skies combined_cmb_lensing_signal"
-author: "CMBdata Collaboration"
+author: "CMB-S4 Collaboration"
 description: "PanEx V1 Skies combined_cmb_lensing_signal"
 date_created: "2023-09-12"
 seo:
