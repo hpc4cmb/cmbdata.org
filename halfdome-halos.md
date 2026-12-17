@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies SPT3G halos"
+title: "Dataset: Half Dome halos"
 author: "Panexperiment Galactic Science Group"
-description: "PanEx V1 Skies SPT3G halos"
+description: "Half Dome halos"
 date_created: "2024-09-17"
 seo:
   type: Dataset

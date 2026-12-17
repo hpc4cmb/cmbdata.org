@@ -7,7 +7,7 @@ date_created: "2023-08-10"
 
 [Back to catalog](./#data-releases)
 
-# Data Release: Simons Observatory PanEx V1 Skies (PanExV1)
+# Data Release: LiteBIRD PanEx V1 Skies (PanExV1)
 
 ## Description
 

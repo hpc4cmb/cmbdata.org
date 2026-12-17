@@ -35,7 +35,7 @@ For more details see the [The HalfDome Multi-Survey Cosmological Simulations: N-
 
 The Half-Dome simulation results are publicly available. Individual
 files may be downloaded using the links on the dataset pages with no need of logging in or using Globus. You can
-also access the data through the Globus web interface: [![Download via Globus](images/globus-logo.png)](https://app.globus.org/file-manager?origin_id=38f01147-f09e-483d-a552-3866669a846d&origin_path=%2Fdatareleases%2Fpanexv1%2F)
+also access the data through the Globus web interface: [![Download via Globus](images/globus-logo.png)](https://app.globus.org/file-manager?origin_id=53b2a147-ae9d-4bbf-9d18-3b46d133d4bb&origin_path=%2Fhalfdome%2Ffull_res%2F)
 
 ## Datasets
 

@@ -1,7 +1,7 @@
 ---
-title: "Dataset: PanEx V1 Skies SPT3G lensing"
+title: "Dataset: Half Dome lensing"
 author: "Panexperiment Galactic Science Group"
-description: "PanEx V1 Skies SPT3G lensing"
+description: "Half Dome lensing"
 date_created: "2024-09-17"
 seo:
   type: Dataset

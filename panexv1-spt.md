@@ -7,7 +7,7 @@ date_created: "2024-09-11"
 
 [Back to catalog](./#data-releases)
 
-# Data Release: Simons Observatory PanEx V1 Skies (PanExV1)
+# Data Release: South Pole Telescope SPT-3G PanEx V1 Skies (PanExV1)
 
 ## Description
 
