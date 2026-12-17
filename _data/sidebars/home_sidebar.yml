@@ -5,7 +5,7 @@ entries:
   levels: one
   folders:
 
-  - title: CMBdata
+  - title: CMB-S4
     output: web
     folderitems:
     - title: Data Challenge 0
@@ -14,7 +14,7 @@ entries:
   - title: Pan-Experiment Galactic Science Group Sky simulations
     output: web
     folderitems:
-    - title: CMBdata
+    - title: CMB-S4
       url: "panexv1.html"
       output: web
     - title: Simons Observatory
